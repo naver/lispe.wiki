@@ -3,13 +3,13 @@
 
 [1. Introduction](https://github.com/naver/lispe/wiki/1.-Introduction)
 
-[2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
+* [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
 
-[2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
+* [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
 
-[3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
+* [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
 
-[3.2 Adding your own Dynamic Libraries](https://github.com/naver/lispe/wiki/3.2-Adding-your-own-Dynamic-Libraries)
+* [3.2 Adding your own Dynamic Libraries](https://github.com/naver/lispe/wiki/3.2-Adding-your-own-Dynamic-Libraries)
 
 [4. Use LispE in your C programs](https://github.com/naver/lispe/wiki/4.-Use-LispE-in-your-C---programs)
 
@@ -17,21 +17,21 @@
 
 [6. Help](https://github.com/naver/lispe/wiki/6.-Help)
 
-[6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
+* [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
 
-[6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
+* [6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
 
-[6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
+* [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
 
-[6.4 Functions on List](https://github.com/naver/lispe/wiki/6.4-Functions-on-List)
+* [6.4 Functions on List](https://github.com/naver/lispe/wiki/6.4-Functions-on-List)
 
-[6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
+* [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
 
-[6.6 XML](https://github.com/naver/lispe/wiki/6.6-XML)
+* [6.6 XML](https://github.com/naver/lispe/wiki/6.6-XML)
 
-[6.7 SQLite Library](https://github.com/naver/lispe/wiki/6.7-SQLite-Library)
+* [6.7 SQLite Library](https://github.com/naver/lispe/wiki/6.7-SQLite-Library)
 
-[6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
+* [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
 
 [7. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
 
