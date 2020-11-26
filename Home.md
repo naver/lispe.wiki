@@ -19,7 +19,7 @@
 
 [4. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
 
-[5. Files](https://github.com/naver/lispe/wiki/5.-Files)
+[5. List of the Files in the Interpreter](https://github.com/naver/lispe/wiki/5.-Files)
 
 [6. Language Description](https://github.com/naver/lispe/wiki/6.-Help)
 
