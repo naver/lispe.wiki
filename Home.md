@@ -15,7 +15,9 @@
 
 * [3.2 Adding your own Dynamic Libraries](https://github.com/naver/lispe/wiki/3.2-Adding-your-own-Dynamic-Libraries)
 
-[4. Use LispE in your C programs](https://github.com/naver/lispe/wiki/4.-Use-LispE-in-your-C---programs)
+* [3.3 Use LispE in your C programs](https://github.com/naver/lispe/wiki/3.3-Use-LispE-in-your-C---programs)
+
+[4. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
 
 [5. Files](https://github.com/naver/lispe/wiki/5.-Files)
 
@@ -36,8 +38,6 @@
 * [6.7 SQLite Library](https://github.com/naver/lispe/wiki/6.7-SQLite-Library)
 
 * [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
-
-[7. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
 
 [8. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
