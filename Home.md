@@ -15,7 +15,7 @@
 
 * [3.2 Adding your own Dynamic Libraries](https://github.com/naver/lispe/wiki/3.2-Adding-your-own-Dynamic-Libraries)
 
-* [3.3 Use LispE in your C programs](https://github.com/naver/lispe/wiki/3.3-Use-LispE-in-your-C---programs)
+* [3.3 Using LispE in your C programs](https://github.com/naver/lispe/wiki/3.3-Use-LispE-in-your-C---programs)
 
 [4. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
 
