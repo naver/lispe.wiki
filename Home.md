@@ -15,7 +15,7 @@
 
 [5. Files](https://github.com/naver/lispe/wiki/5.-Files)
 
-[6. Help](https://github.com/naver/lispe/wiki/6.-Help)
+[6. Language Description](https://github.com/naver/lispe/wiki/6.-Help)
 
 * [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
 
