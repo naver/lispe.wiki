@@ -17,5 +17,24 @@
 
 [6. Help](https://github.com/naver/lispe/wiki/6.-Help)
 
-[6.1-Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
+[6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
+
+[6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
+
+[6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
+
+[6.4 Functions on List](https://github.com/naver/lispe/wiki/6.4-Functions-on-List)
+
+[6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
+
+[6.6 XML](https://github.com/naver/lispe/wiki/6.6-XML)
+
+[6.7 SQLite Library](https://github.com/naver/lispe/wiki/6.7-SQLite-Library)
+
+[6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
+
+[7. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
+
+[8. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
+
 
