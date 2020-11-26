@@ -17,7 +17,7 @@
 
 * [3.3 Using LispE in your C programs](https://github.com/naver/lispe/wiki/3.3-Use-LispE-in-your-C---programs)
 
-[4. Internal Editor Help](https://github.com/naver/lispe/wiki/7.-Internal-Editor-Help)
+[4. Internal Editor Help](https://github.com/naver/lispe/wiki/4.-Internal-Editor-Help)
 
 [5. List of the Files in the Interpreter](https://github.com/naver/lispe/wiki/5.-Files)
 
