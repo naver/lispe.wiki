@@ -3,9 +3,13 @@
 
 [1. Introduction](https://github.com/naver/lispe/wiki/1.-Introduction)
 
+[2. Implementation](https://github.com/naver/lispe/wiki/2.-Implementation)
+
 * [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
 
 * [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
+
+[3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
 
 * [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
 
