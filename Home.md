@@ -3,6 +3,8 @@
 
 [1. Introduction](https://github.com/naver/lispe/wiki/1.-Introduction)
 
+* [1.1 Note on Compiling](https://github.com/naver/lispe/wiki/1.1-Note-on-compilation)
+
 [2. Implementation](https://github.com/naver/lispe/wiki/2.-Implementation)
 
 * [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
