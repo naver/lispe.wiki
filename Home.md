@@ -11,6 +11,8 @@
 
 * [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
 
+* [2.3 List Implementation](https://github.com/naver/lispe/wiki/2.3-Lists)
+
 [3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
 
 * [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
