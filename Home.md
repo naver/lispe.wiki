@@ -43,7 +43,7 @@
 
 * [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
 
-* [6.9 Composition and Lazy Evaluation](https://github.com/naver/lispe/wiki/6.9-Composition-and-Lazy-Evaluation)
+* [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
