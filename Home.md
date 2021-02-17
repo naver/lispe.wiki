@@ -9,17 +9,14 @@
 [2. Implementation](https://github.com/naver/lispe/wiki/2.-Implementation)
 
 * [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
-
 * [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
-
 * [2.3 List Implementation](https://github.com/naver/lispe/wiki/2.3-Lists)
+* [2.4 Terminal Recursion](https://github.com/naver/lispe/wiki/2.4-Catch-a-Terminal-Recursion)
 
 [3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
 
 * [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
-
 * [3.2 Adding your own Dynamic Libraries](https://github.com/naver/lispe/wiki/3.2-Adding-your-own-Dynamic-Libraries)
-
 * [3.3 Using LispE in your C programs](https://github.com/naver/lispe/wiki/3.3-Use-LispE-in-your-C---programs)
 
 [4. Internal Editor Help](https://github.com/naver/lispe/wiki/4.-Internal-Editor-Help)
@@ -29,21 +26,13 @@
 [6. Language Description](https://github.com/naver/lispe/wiki/6.-Help)
 
 * [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
-
 * [6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
-
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
-
 * [6.4 Functions on List](https://github.com/naver/lispe/wiki/6.4-Functions-on-List)
-
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
-
 * [6.6 XML](https://github.com/naver/lispe/wiki/6.6-XML)
-
 * [6.7 SQLite Library](https://github.com/naver/lispe/wiki/6.7-SQLite-Library)
-
 * [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
-
 * [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
