@@ -47,5 +47,5 @@
 * [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
-
+[8. MiniZork](https://github.com/naver/lispe/wiki/8.-Mini-Zork:-A-functional-adventure)
 
