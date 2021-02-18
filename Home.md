@@ -11,7 +11,7 @@
 * [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
 * [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
 * [2.3 List Implementation](https://github.com/naver/lispe/wiki/2.3-Lists)
-* [2.4 Terminal Recursion](https://github.com/naver/lispe/wiki/2.4-Catch-a-Terminal-Recursion)
+* [2.4 Tail Call](https://github.com/naver/lispe/wiki/2.4-Catch-a-Tail-Call)
 
 [3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
 
