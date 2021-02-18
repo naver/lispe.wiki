@@ -2,19 +2,16 @@
 
 
 [1. Introduction](https://github.com/naver/lispe/wiki/1.-Introduction)
-
 * [1.1 Note on Compiling](https://github.com/naver/lispe/wiki/1.1-Note-on-compilation)
 * [1.2 Jag](https://github.com/naver/lispe/wiki/1.2-Jag:-Terminal-Editor-With-Mouse-Support-and-Colour-Highlighting)
 
 [2. Implementation](https://github.com/naver/lispe/wiki/2.-Implementation)
-
 * [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
 * [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
 * [2.3 List Implementation](https://github.com/naver/lispe/wiki/2.3-Lists)
 * [2.4 Tail Call](https://github.com/naver/lispe/wiki/2.4-Catch-a-Tail-Call)
 
 [3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
-
 * [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
 * [3.2 Adding your own Dynamic Libraries](https://github.com/naver/lispe/wiki/3.2-Adding-your-own-Dynamic-Libraries)
 * [3.3 Using LispE in your C programs](https://github.com/naver/lispe/wiki/3.3-Use-LispE-in-your-C---programs)
@@ -24,7 +21,6 @@
 [5. List of the Files in the Interpreter](https://github.com/naver/lispe/wiki/5.-Files)
 
 [6. Language Description](https://github.com/naver/lispe/wiki/6.-Help)
-
 * [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
 * [6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
