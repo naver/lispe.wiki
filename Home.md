@@ -31,6 +31,7 @@
 * [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
 * [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 * [6.10 The extract method](https://github.com/naver/lispe/wiki/6.10-Stealing-from-Python:-the-'extract'-method)
+* [6.11 Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
