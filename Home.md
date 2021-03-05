@@ -20,7 +20,7 @@
 
 [5. List of the Files in the Interpreter](https://github.com/naver/lispe/wiki/5.-Files)
 
-[6. Language Description](https://github.com/naver/lispe/wiki/6.-Help)
+[6. Language Description](https://github.com/naver/lispe/wiki/6.-The-LispE-language)
 * [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
 * [6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
