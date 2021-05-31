@@ -32,6 +32,8 @@
 * [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 * [6.10 The extract method](https://github.com/naver/lispe/wiki/6.10-Stealing-from-Python:-the-'extract'-method)
 * [6.11 Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
+* [6.12 Borrowing from APL]
+* [6.13 Infix Notation](https://github.com/naver/lispe/wiki/6.13-Infix-Notation)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
