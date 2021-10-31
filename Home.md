@@ -10,6 +10,7 @@
 * [2.2 How the Interpreter Works](https://github.com/naver/lispe/wiki/2.2-How-the-Interpreter-Works)
 * [2.3 List Implementation](https://github.com/naver/lispe/wiki/2.3-Lists)
 * [2.4 Tail Call](https://github.com/naver/lispe/wiki/2.4-Catch-a-Tail-Call)
+* [2.5 LispE vs. Python](https://github.com/naver/lispe/wiki/2.5--LispE-vs.-Python:-A-Stochastic-Gradient-Descent-Comparison)
 
 [3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
 * [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
