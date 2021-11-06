@@ -35,6 +35,7 @@
 * [6.12 Borrowing from APL](https://github.com/naver/lispe/wiki/6.12-Inspiration-from-APL)
 * [6.13 Infix Notation](https://github.com/naver/lispe/wiki/6.13-Infix-Notation)
 * [6.14 Data Structures](https://github.com/naver/lispe/wiki/6.14-Data-Structures)
+* [6.15 Pattern Functions](https://github.com/naver/lispe/wiki/6.15-Pattern-Functions)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
