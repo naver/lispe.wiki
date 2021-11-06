@@ -23,9 +23,8 @@
 
 [6. Language Description](https://github.com/naver/lispe/wiki/6.-The-LispE-language)
 * [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
-* [6.2 Data Structures](https://github.com/naver/lispe/wiki/6.2-Data-Structures)
+* [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
-* [6.4 Functions on List](https://github.com/naver/lispe/wiki/6.4-Functions-on-List)
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
 * [6.6 XML](https://github.com/naver/lispe/wiki/6.6-XML)
 * [6.7 SQLite Library](https://github.com/naver/lispe/wiki/6.7-SQLite-Library)
@@ -35,6 +34,7 @@
 * [6.11 Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
 * [6.12 Borrowing from APL](https://github.com/naver/lispe/wiki/6.12-Inspiration-from-APL)
 * [6.13 Infix Notation](https://github.com/naver/lispe/wiki/6.13-Infix-Notation)
+* [6.14 Data Structures](https://github.com/naver/lispe/wiki/6.14-Data-Structures)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
