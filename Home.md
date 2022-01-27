@@ -33,7 +33,7 @@
 * [5.11 Ontologies](https://github.com/naver/lispe/wiki/5.11-Ontologies)
 * [5.12 Sockets](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[6. Reflection on LispE](https://github.com/naver/lispe/wiki/6.-Reflection-on-LispE)
+[6. LispE Language](https://github.com/naver/lispe/wiki/6.-LispE-Language)
 * [6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Functions)
 * [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
