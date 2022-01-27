@@ -21,8 +21,8 @@
 
 [5. List of the Files in the Interpreter](https://github.com/naver/lispe/wiki/5.-Files)
 
-[6. Language Description](https://github.com/naver/lispe/wiki/6.-The-LispE-language)
-* [6.1 Description of methods and operators](https://github.com/naver/lispe/wiki/6.1-Description-of-methods-and-operators)
+[6. Reflection on LispE](https://github.com/naver/lispe/wiki/6.-Reflection-on-LispE)
+* [6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Functions)
 * [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
@@ -35,7 +35,6 @@
 * [6.12 Borrowing from APL](https://github.com/naver/lispe/wiki/6.12-Inspiration-from-APL)
 * [6.13 Infix Notation](https://github.com/naver/lispe/wiki/6.13-Infix-Notation)
 * [6.14 Data Structures](https://github.com/naver/lispe/wiki/6.14-Data-Structures)
-* [6.15 Pattern Functions](https://github.com/naver/lispe/wiki/6.15-Pattern-Functions)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
