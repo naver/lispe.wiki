@@ -30,7 +30,7 @@
 * [5.8 Strings](https://github.com/naver/lispe/wiki/5.8-Strings)
 * [5.9 Regular Expressions](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
 * [5.10 Math and Random Functions](https://github.com/naver/lispe/wiki/5.10-Math-and-Random-Functions)
-* [5.11 Ontologies](https://github.com/naver/lispe/wiki/5.11-Ontologies]
+* [5.11 Ontologies](https://github.com/naver/lispe/wiki/5.11-Ontologies)
 * [5.12 Sockets](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [6. Reflection on LispE](https://github.com/naver/lispe/wiki/6.-Reflection-on-LispE)
