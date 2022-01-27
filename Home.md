@@ -19,7 +19,19 @@
 
 [4. Internal Editor Help](https://github.com/naver/lispe/wiki/4.-Internal-Editor-Help)
 
-[5. List of the Files in the Interpreter](https://github.com/naver/lispe/wiki/5.-Files)
+[5. Description of LispE](https://github.com/naver/lispe/wiki/5.-LispE-Description)
+* [5.1 Operators](https://github.com/naver/lispe/wiki/5.1-Operators)
+* [5.2 Functions](https://github.com/naver/lispe/wiki/5.2-Functions)
+* [5.3 A la APL](https://github.com/naver/lispe/wiki/5.3-A-la-APL)
+* [5.4 A la Haskell](https://github.com/naver/lispe/wiki/5.4-A-la-Haskell)
+* [5.5 Graphic Instructions](https://github.com/naver/lispe/wiki/5.5-Graphic-Instructions)
+* [5.6 System And Dates](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+* [5.7 Files](https://github.com/naver/lispe/wiki/5.7-Files)
+* [5.8 Strings](https://github.com/naver/lispe/wiki/5.8-Strings)
+* [5.9 Regular Expressions](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+* [5.10 Math and Random Functions](https://github.com/naver/lispe/wiki/5.10-Math-and-Random-Functions)
+* [5.11 Ontologies](https://github.com/naver/lispe/wiki/5.11-Ontologies]
+* [5.12 Sockets](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [6. Reflection on LispE](https://github.com/naver/lispe/wiki/6.-Reflection-on-LispE)
 * [6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Functions)
