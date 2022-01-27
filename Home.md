@@ -19,7 +19,7 @@
 
 [4. Internal Editor Help](https://github.com/naver/lispe/wiki/4.-Internal-Editor-Help)
 
-[5. Description ofFunctions, Operators and Libraries](https://github.com/naver/lispe/wiki/5.-Description-of-Functions,-Operators-and-Libraries)
+[5. Description of Functions, Operators and Libraries](https://github.com/naver/lispe/wiki/5.-Description-of-Functions,-Operators-and-Libraries)
 * [5.1 Operators](https://github.com/naver/lispe/wiki/5.1-Operators)
 * [5.2 Functions](https://github.com/naver/lispe/wiki/5.2-Functions)
 * [5.3 A la APL](https://github.com/naver/lispe/wiki/5.3-A-la-APL)
