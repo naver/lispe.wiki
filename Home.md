@@ -40,13 +40,13 @@
 * [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
+* [6.6 Infix Notation](https://github.com/naver/lispe/wiki/6.6-Infix-Notation)
+* [6.7 Data Structures](https://github.com/naver/lispe/wiki/6.7-Data-Structures)
 * [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
 * [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 * [6.10 The extract method](https://github.com/naver/lispe/wiki/6.10-Stealing-from-Python:-the-'extract'-method)
 * [6.11 Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
 * [6.12 Borrowing from APL](https://github.com/naver/lispe/wiki/6.12-Inspiration-from-APL)
-* [6.13 Infix Notation](https://github.com/naver/lispe/wiki/6.13-Infix-Notation)
-* [6.14 Data Structures](https://github.com/naver/lispe/wiki/6.14-Data-Structures)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
