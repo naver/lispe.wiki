@@ -34,6 +34,8 @@
 * [5.12 Sockets](https://github.com/naver/lispe/wiki/5.12-Sockets)
 * [5.13 XML](https://github.com/naver/lispe/wiki/5.13-XML)
 * [5.14 SQLite Library](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+* [5.15 Transducer Library](https://github.com/naver/lispe/wiki/5.15-Transducer)
+
 
 [6. LispE Language](https://github.com/naver/lispe/wiki/6.-LispE-Language)
 * [6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Functions)
@@ -42,11 +44,10 @@
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
 * [6.6 Infix Notation](https://github.com/naver/lispe/wiki/6.6-Infix-Notation)
 * [6.7 Data Structures](https://github.com/naver/lispe/wiki/6.7-Data-Structures)
-* [6.8 Transducer](https://github.com/naver/lispe/wiki/6.8-Transducer)
+* [6.8 Borrowing from APL](https://github.com/naver/lispe/wiki/6.8-Inspiration-from-APL)
 * [6.9 Retrofitting Haskell into Lisp](https://github.com/naver/lispe/wiki/6.9-Retrofitting-Haskell-into-Lisp)
 * [6.10 The extract method](https://github.com/naver/lispe/wiki/6.10-Stealing-from-Python:-the-'extract'-method)
 * [6.11 Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
-* [6.12 Borrowing from APL](https://github.com/naver/lispe/wiki/6.12-Inspiration-from-APL)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
 
