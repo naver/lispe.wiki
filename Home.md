@@ -4,6 +4,7 @@
 [1. Introduction](https://github.com/naver/lispe/wiki/1.-Introduction)
 * [1.1 Note on Compiling](https://github.com/naver/lispe/wiki/1.1-Note-on-compilation)
 * [1.2 Jag](https://github.com/naver/lispe/wiki/1.2-Jag:-Terminal-Editor-With-Mouse-Support-and-Colour-Highlighting)
+* [1.3 Installers Mac & Windows](https://github.com/naver/lispe/wiki/1.3-Installers-for-Mac-OS-and-Windows)
 
 [2. Implementation](https://github.com/naver/lispe/wiki/2.-Implementation)
 * [2.1 Structure of the interpreter](https://github.com/naver/lispe/wiki/2.1-The-Structure-of-the-Interpreter)
