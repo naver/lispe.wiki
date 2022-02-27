@@ -50,7 +50,7 @@
 * [6.10 The extract method](https://github.com/naver/lispe/wiki/6.10-Stealing-from-Python:-the-'extract'-method)
 * [6.11 FLTK: Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
 
-[7. As a Shell](https://github.com/naver/lispe/wiki/8.-Shell)
+[7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
 
 [8. MiniZork](https://github.com/naver/lispe/wiki/8.-Mini-Zork:-A-functional-adventure)
 
