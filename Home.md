@@ -50,6 +50,7 @@
 * [6.10 The extract method](https://github.com/naver/lispe/wiki/6.10-Stealing-from-Python:-the-'extract'-method)
 * [6.11 FLTK: Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
 * [6.12 Coding/Decoding Unicode characters and Emojis](https://github.com/naver/lispe/wiki/6.12-Working-with-UTF8,-UTF16-and-UTF32-characters-in-CPlusPlus,-and-by-the-way-with-emojis-as-well...)
+* [6.13 Create your own language](https://github.com/naver/lispe/wiki/6.13-Create-your-own-language-with-a-lot-of-transpiling:-in-LispE)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
 
