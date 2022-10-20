@@ -51,6 +51,7 @@
 * [6.11 FLTK: Graphic Library](https://github.com/naver/lispe/wiki/6.11-Building-your-own-Graphic-Library-based-on-FLTK)
 * [6.12 Coding/Decoding Unicode characters and Emojis](https://github.com/naver/lispe/wiki/6.12-Working-with-UTF8,-UTF16-and-UTF32-characters-in-CPlusPlus,-and-by-the-way-with-emojis-as-well...)
 * [6.13 Create your own language](https://github.com/naver/lispe/wiki/6.13-Create-your-own-language-with-a-lot-of-transpiling:-in-LispE)
+* [6.14 Text Generation with LispE](https://github.com/naver/lispe/wiki/6.14-Text-Generation-LispE-with-a-Grammar)
 * [6.15 Programming is Greek to me... Literally](https://github.com/naver/lispe/wiki/6.15-Programming-is-Greek-to-me...-Literally)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
