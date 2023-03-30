@@ -54,7 +54,7 @@
 * [6.14 Text Generation with LispE](https://github.com/naver/lispe/wiki/6.14-Text-Generation-LispE-with-a-Grammar)
 * [6.15 Programming is Greek to me... Literally](https://github.com/naver/lispe/wiki/6.15-Programming-is-Greek-to-me...-Literally)
 * [6.16 Why Lisp](https://github.com/naver/lispe/wiki/6.16-Why-Lisp)
-* [6.17 WebAssembly](https://github.com/naver/lispe/wiki/6.16-Why-Lisp)
+* [6.17 WebAssembly](https://github.com/naver/lispe/wiki/6.17-A-WebAssembly-version-of-LispE)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
 
