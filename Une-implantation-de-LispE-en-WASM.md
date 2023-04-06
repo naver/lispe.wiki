@@ -64,3 +64,126 @@ STACK_SIZE=20971520
 ```
 
 Il est essentiel de comprendre que cette mémoire sert non seulement d'espace d'exécution pour un programme WebAssembly, mais également de zone d'échange pour les fonctions exportées par la bibliothèque. Par conséquent, les arguments des fonctions WASM doivent être alloués dans cet espace mémoire spécifique.
+
+### Chaînes de caractères
+
+L'un des aspects les plus difficiles de WebAssembly est qu'il nécessite que les chaînes de caractères soient passées sous forme de tableaux d'entiers, où chaque caractère est encodé en UTF-16. Par conséquent, ces tableaux sont d'abord convertis en chaînes de caractères UTF-32 en LispE, car c'est l'encodage de base des chaînes de caractères dans ce langage, puis, si la sortie est également une chaîne de caractères, ils sont convertis de nouveau en tableaux d'entiers.
+
+Nous fournissons de nombreuses fonctions différentes pour encoder et décoder ces tableaux pour les _caractères, les entiers et les flottants_.
+
+```JavaScript
+// Encode une chaîne de caractères en un tableau d'entiers
+const encode = function stringToIntegerArray(str, array) { ... };
+
+// Décode un tableau d'entiers en chaîne de caractères
+const decode = function integerArrayToString(array, sz) { ... };
+
+// Fournit des caractères sous forme d'entiers
+function provideCharactersAsInts(code) { ... };
+
+etc.
+```
+
+## Playground: _index.html_
+
+Nous avons fourni un exemple d'utilisation de cette bibliothèque dans le fichier `index.html`.
+Vous devez d'abord lancer un serveur.
+
+#### Lancement d'un serveur
+
+Déplacez-vous dans le répertoire où se trouve `lispe.wasm`.
+
+Exécutez :
+
+```
+emrun --port 8080 .
+```
+
+Vous pouvez également utiliser Python :
+
+```
+python -m http.server --directory . 8080
+````
+Ensuite, vous pouvez utiliser l'adresse : `http://localhost:8080` dans n'importe quel navigateur pour interagir avec LispE.
+
+### Exécution de code
+
+Comme le montre l'exemple, il est possible d'interagir avec `lispe.wasm` de manière simple. Vous pouvez ajouter du code, le compiler et l'exécuter instantanément. Pour ré-exécuter du code, positionnez simplement le curseur au début de la ligne que vous souhaitez ré-exécuter.
+
+![](https://github.com/naver/lispe/blob/master/binaries/wasm/example_wasm.png)
+
+Par défaut, la méthode `callEval` prend le code et renvoie une chaîne de caractères en résultat. Dans de nombreux cas, cela peut être adéquat, mais il est également possible de renvoyer des valeurs numériques ou des listes de valeurs numériques. Vous pouvez même minimiser la compilation en initialisant directement des variables avec des listes ou des chaînes de caractères, par exemple (voir _callSetq_).
+
+En référence à notre exemple précédent : `(geometric_distribution 20 0.3)`, il est possible de l'exécuter de manière à renvoyer un tableau JavaScript ou une chaîne de caractères.
+
+Notez que dans l'interface graphique, le premier cas est couvert par le bouton `As a list of integers`, tandis qu'un simple appel à `Reset/RUN` renverra une chaîne de caractères. De plus, la zone de texte : `DATA` est automatiquement transformée en une variable de nom `DATA` (sic) dans l'interpréteur, avec comme valeur le contenu de cette zone de texte.
+
+Les fonctions sous-jacentes qui sont appelées sont les suivantes:
+
+
+```Javascript
+var result = callEvalToInts("(geometric_distribution 20 0.3)", 1000), ce qui donne : 8,0,4,1,0,2,2,2,4,1
+```
+
+tandis que
+
+```Javascript
+var result = callEval("(geometric_distribution 20 0.3)", 1000), donne : "(2 1 0 1 1 0 0 11 5 11)"
+```
+
+nous oblige à analyser la chaîne ci-dessus pour extraire la table correspondante.
+
+### Persistance
+
+Chaque appel à une fonction _callEval_ conserve toutes les variables créées en mémoire.
+Ainsi, il est possible d'enchaîner les appels sans perdre les valeurs intermédiaires :
+
+```Javascript
+(async () => {
+    await callEval("(setq r 100)", 1000)
+    await callEval("(+= r 1000)", 1000)
+    await callEval("(println r)",1000)
+    await callEval("r", 100);
+})();
+```
+
+Remarquez deux choses sur le code ci-dessus :
+
+1. Les appels consécutifs sont _asynchrones_.
+1. La dernière ligne exécutée dans un code renvoie la valeur finale de l'évaluation, dans ce cas `r` qui vaut 1100.
+
+D'autre part, ces variables n'existent que dans l'espace mémoire de `lispe.wasm`. Cela garantit la confidentialité des données traitées car l'exécution est locale et ne passe par aucun serveur. Les données sont conservées dans la mémoire locale de l'utilisateur et non dans celle d'un serveur distant.
+
+Bien sûr, il est beaucoup plus efficace d'appeler `callEval` avec tout le code en une fois. Néanmoins, l'exécution renverra en résultat la dernière ligne du code.
+
+## Conclusion
+
+Aujourd'hui, WebAssembly offre aux développeurs JavaScript l'accès à des modules compilés dans d'autres langages tels que C++, Rust ou C#. Grâce à des outils tels que _emsdk_, passer du code C++ au code WebAssembly est relativement simple, bien que la gestion de la mémoire et le passage des arguments nécessitent une certaine attention. Ainsi, nous pouvons offrir une extension très intéressante à JavaScript sous la forme d'un interpréteur LispE, qui complète JavaScript avec un ensemble très riche d'instructions, en particulier pour la manipulation de listes et de chaînes de caractères, grâce à une intégration serrée.
+
+En particulier, LispE offre la possibilité d'écrire des *one-liners* remarquablement compacts :
+
+* Séparer une chaîne en sous-chaînes
+```Lisp
+// Sépare une chaîne en sous-chaînes
+(segment "This is the 100 test"); ("This" "is" "the" "100" "test")
+```
+
+* Filtres puissants basés sur une expression régulière :
+
+```Lisp
+(filterlist (λ(x) (rgx_match (rgx "%C%a+") x)) (segment "The lady lives in Paris. She lives in Montmartre")
+
+qui donne : ("The" "Paris" "She" "Montmartre")
+``` 
+
+L'API permet d'exploiter le langage en retournant des listes ou des valeurs directement. Ainsi, un appel à l'exemple de filtre renverra un tableau de chaînes de caractères :
+
+```JavaScript
+lst = callEvalToStrings("(filterlist (λ(x) (rgx_match (rgx "%C%a+") x)) (segment "The lady lives in Paris")), 1000);
+
+// lst est : La,Paris
+```
+
+Enfin, l'exécution locale du code garantit la confidentialité des données de l'utilisateur et facilite les vérifications ou les calculs dans le navigateur sans avoir à passer par un serveur.
+
+LispE est un langage très riche comme le montre la [documentation](https://github.com/naver/lispe/wiki/5.-Description-of-Functions,-Operators-and-Libraries) qui offre aux développeurs d'autres façons de concevoir et de mettre en œuvre leur code pour le Web.
