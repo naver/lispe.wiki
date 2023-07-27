@@ -56,6 +56,7 @@
 * [6.16 Why Lisp](https://github.com/naver/lispe/wiki/6.16-Why-Lisp)
 * [6.17 WebAssembly](https://github.com/naver/lispe/wiki/6.17-A-WebAssembly-version-of-LispE)
 * [6.18 Handling strings in WASM](https://github.com/naver/lispe/wiki/6.18-Handling-strings-in-WASM-without-burning-yourself)
+* [6.19 LispE isn't exactly your granny's Lisp](https://github.com/naver/lispe/wiki/6.19-LispE-isn't-exactly-your-granny's-Lisp)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
 
