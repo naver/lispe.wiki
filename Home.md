@@ -1,5 +1,6 @@
 # Index
 
+[Index of Functions](https://github.com/naver/lispe/wiki/Index-of-functions)
 
 [1. Introduction](https://github.com/naver/lispe/wiki/1.-Introduction)
 * [1.1 Note on Compiling](https://github.com/naver/lispe/wiki/1.1-Note-on-compilation)
