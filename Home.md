@@ -38,6 +38,7 @@
 * [5.14 SQLite Library](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 * [5.15 Transducer Library](https://github.com/naver/lispe/wiki/5.15-Transducer)
 * [5.16 cURL Library](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+* [5.17 BLAS Library](https://github.com/naver/lispe/wiki/5.17-BLAS-Library)
 
 [6. LispE Language](https://github.com/naver/lispe/wiki/6.-LispE-Language)
 * [6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Functions)
