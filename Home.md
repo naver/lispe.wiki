@@ -42,6 +42,7 @@
 
 [6. LispE Language](https://github.com/naver/lispe/wiki/6.-LispE-Language)
 * [6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Functions)
+  * [6.1.1 Macro Functions](https://github.com/naver/lispe/wiki/6.1.1-Macro-Functions)
 * [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
