@@ -153,7 +153,7 @@ Here is the list of functions available in _lispe_:
 
 [last : (last e)](https://github.com/naver/lispe/wiki/5.2-Functions#last-last-e)
 
-[let : (let v1 val1..vn valn i1..in)](https://github.com/naver/lispe/wiki/5.2-Functions#let-let-var1-value1--varn-valuen-i1in)
+[let : (let v1 val1..vn valn i1..in)](https://github.com/naver/lispe/wiki/5.2-Functions#let-let--var1-value1--varn-valuen-i1in)
 
 [link: (link str atom)](https://github.com/naver/lispe/wiki/5.2-Functions#link-link-str-atom)
 
