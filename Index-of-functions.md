@@ -259,6 +259,8 @@ Here is the list of functions available in _lispe_:
 
 [rotate : (rotate x nb)](https://github.com/naver/lispe/wiki/5.2-Functions#rotate-rotate-x-booleannb)
 
+[scanlist : (scanlist action let)](https://github.com/naver/lispe/wiki/5.2-Functions#scanlist-scanlist-action-lst)
+
 [self : (self e1 e2..)](https://github.com/naver/lispe/wiki/5.2-Functions#self-self-e1-e2)
 
 [select: (select c1 c2 c3)](https://github.com/naver/lispe/wiki/5.2-Functions#select-select-c1-c2-c3)
