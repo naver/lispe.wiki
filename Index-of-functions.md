@@ -109,6 +109,8 @@ Here is the list of functions available in _lispe_:
 
 [fappend: (append pathname data)](https://github.com/naver/lispe/wiki/5.2-Functions#fappend-fappend-pathname-data)
 
+[fopen: (fopen pathname op)](https://github.com/naver/lispe/wiki/5.2-Functions#fopen-fopen-pathname-op)
+
 [filterlist: (filterlist condition list)](https://github.com/naver/lispe/wiki/5.2-Functions#filterlist-filterlist-condition-list)
 
 [find : (find e o pos)](https://github.com/naver/lispe/wiki/5.2-Functions#find-find-e-o-pos)
@@ -122,6 +124,18 @@ Here is the list of functions available in _lispe_:
 [float: (float e)](https://github.com/naver/lispe/wiki/5.2-Functions#float-float-e)
 
 [floats: (floats e)](https://github.com/naver/lispe/wiki/5.2-Functions#floats-floats-e)
+
+[fclose: (fclose fe)](https://github.com/naver/lispe/wiki/5.2-Functions#fclose-fclose-fe)
+
+[fgetchars: (fgetchars fe nb)](https://github.com/naver/lispe/wiki/5.2-Functions#fgetchars-fgetchars-fe-nb)
+
+[fputchars: (fputchars fe str)](https://github.com/naver/lispe/wiki/5.2-Functions#fputchars-fputchar-fe-str)
+
+[fseek: (fseek fe pos)](https://github.com/naver/lispe/wiki/5.2-Functions#fseek-fseek-fe-pos)
+
+[fsize: (fsize fe)](https://github.com/naver/lispe/wiki/5.2-Functions#fsize-fsize-pathnamefe)
+
+[ftell: (ftell fe)](https://github.com/naver/lispe/wiki/5.2-Functions#ftell-ftell-fe)
 
 [fread: (fread pathname)](https://github.com/naver/lispe/wiki/5.2-Functions#fread-fread-pathname)
 
