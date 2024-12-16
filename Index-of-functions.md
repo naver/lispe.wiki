@@ -299,7 +299,7 @@ Here is the list of functions available in _lispe_:
 
 [seth : (seth label value)](https://github.com/naver/lispe/wiki/5.2-Functions#seth-set-a-value-in-the-common-thread-space)
 
-[shift: (shift op l (nb))](https://github.com/naver/lispe/wiki/5.2-Functions#shift-shift-op-lst-nb)
+[shift: (shift op lst (nb))](https://github.com/naver/lispe/wiki/5.2-Functions#shift-shift-op-lst-nb)
 
 [short: (short e)](https://github.com/naver/lispe/wiki/5.2-Functions#short-short-e)
 
