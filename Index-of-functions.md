@@ -327,6 +327,8 @@ Here is the list of functions available in _lispe_:
 
 [strings : (strings e)](https://github.com/naver/lispe/wiki/5.2-Functions#strings-strings-e)
 
+[swap : (swap l p1 (p2))](https://github.com/naver/lispe/wiki/5.2-Functions#swap--swap-lst-p1-p2)
+
 [switch](https://github.com/naver/lispe/wiki/5.2-Functions#switch-switch-v-c0-codes-c1-codes-true-final_action)
 
 [takelist: (takelist condition list)](https://github.com/naver/lispe/wiki/5.2-Functions#takelist-takelist-condition-list)
