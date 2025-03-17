@@ -13,6 +13,7 @@
 * [2.3 List Implementation](https://github.com/naver/lispe/wiki/2.3-Lists)
 * [2.4 Tail Call](https://github.com/naver/lispe/wiki/2.4-Catch-a-Tail-Call)
 * [2.5 LispE vs. Python](https://github.com/naver/lispe/wiki/2.5--LispE-vs.-Python:-A-Stochastic-Gradient-Descent-Comparison)
+* [2.6 Fast hash map for symbols](https://github.com/naver/lispe/wiki/2.6-Fast-hash-map-for-symbols)
 
 [3. Extensions](https://github.com/naver/lispe/wiki/3.-Extensions)
 * [3.1 How to enrich LispE](https://github.com/naver/lispe/wiki/3.1-How-to-enrich-LispE)
