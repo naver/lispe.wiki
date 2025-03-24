@@ -67,3 +67,4 @@
 
 [8. MiniZork](https://github.com/naver/lispe/wiki/8.-Mini-Zork:-A-functional-adventure)
 
+[9. LispE in a Nutshell](https://github.com/naver/lispe/wiki/9.-LispE-in-a-Nutshell)
