@@ -42,7 +42,7 @@
 * [5.17 BLAS Library](https://github.com/naver/lispe/wiki/5.17-BLAS-Library)
 
 [6. LispE Language](https://github.com/naver/lispe/wiki/6.-LispE-Language)
-*[6.1 Pattern Functions]()
+*[6.1 Pattern Functions](https://github.com/naver/lispe/wiki/6.1-Pattern-Matching-in-LispE)
   * [6.1.1 defpat and defpred: Pattern Functions](https://github.com/naver/lispe/wiki/6.1.1-Pattern-Functions)
   * [6.1.2 defmacro: Macro Functions](https://github.com/naver/lispe/wiki/6.1.2-Macro-Functions)
 * [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
