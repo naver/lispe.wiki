@@ -105,7 +105,7 @@ Here is the list of functions available in _lispe_:
 
 [eval](https://github.com/naver/lispe/wiki/5.2-Functions#eval)
 
-[evaljs](https://github.com/naver/lispe/wiki/5.2-Functions#evaljs)
+[evaljs (JavaScript Interpreter, only available in LispE WASM)](https://github.com/naver/lispe/wiki/5.2-Functions#evaljs)
 
 [explode: (explode string)](https://github.com/naver/lispe/wiki/5.2-Functions#explode-explode-chaine)
 
