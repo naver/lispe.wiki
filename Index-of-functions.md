@@ -105,6 +105,8 @@ Here is the list of functions available in _lispe_:
 
 [eval](https://github.com/naver/lispe/wiki/5.2-Functions#eval)
 
+[evaljs](https://github.com/naver/lispe/wiki/5.2-Functions#evaljs)
+
 [explode: (explode string)](https://github.com/naver/lispe/wiki/5.2-Functions#explode-explode-chaine)
 
 [extract: (extract e i1 (i2)), i2 is optional](https://github.com/naver/lispe/wiki/5.2-Functions#extract-extract-e-i1-i2-i2-is-optional)
