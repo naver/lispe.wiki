@@ -76,6 +76,8 @@ Here is the list of functions available in _lispe_:
 
 [defpred: predicate pattern function definition](https://github.com/naver/lispe/wiki/5.2-Functions#defpred-defpred-label-param1-param2-code)
 
+[defprol: à la Prolog pattern function definition](https://github.com/naver/lispe/wiki/5.2-Functions#defprol-defprol-label-param1-param2-code)
+
 [defspace: defines a space](https://github.com/naver/lispe/wiki/5.2-Functions#defspace-defspace-name-)
 
 [dictionary: creates a dictionary indexes on strings](https://github.com/naver/lispe/wiki/5.2-Functions#dictionary-dictionary-indexed-on-strings)
