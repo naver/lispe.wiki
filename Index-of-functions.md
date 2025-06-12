@@ -38,9 +38,9 @@ Here is the list of functions available in _lispe_:
 
 [bappend: (bappend pathname list_of_shorts)](https://github.com/naver/lispe/wiki/5.2-Functions#bappend)
 
-[bernoulli_distribution (nb (alpha 0.5)) Bernoulli distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[bernoulli_distribution: Bernoulli distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
-[binomial_distribution (nb (alpha 1) (beta 0.5)) binomial distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[binomial_distribution: binomial distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [block](https://github.com/naver/lispe/wiki/5.2-Functions#block)
 
@@ -56,13 +56,13 @@ Here is the list of functions available in _lispe_:
 
 [catch](https://github.com/naver/lispe/wiki/5.2-Functions#catch)
 
-[cauchy_distribution (nb (alpha 0) (beta 1)) Cauchy distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[cauchy_distribution: Cauchy distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [cbrt (val) calculates the cubic root](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [check : (check CONDITION I1..In)](https://github.com/naver/lispe/wiki/5.2-Functions#check-check-condition-i1in)
 
-[chi_squared_distribution (nb alpha) Chi-squared distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[chi_squared_distribution: Chi-squared distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [chr (nb) Returns the Unicode character corresponding to the code 'nb'](https://github.com/naver/lispe/wiki/5.8-Strings)
 
@@ -156,7 +156,7 @@ Here is the list of functions available in _lispe_:
 
 [dictionarytreen: creates a dictionary ordered on numbers](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytreen-dictionary-indexed-on-sorted-numbers)
 
-[discrete_distribution (nb list) Discrete distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[discrete_distribution: Discrete distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [digitp (str) Checks if the string contains only digits](https://github.com/naver/lispe/wiki/5.8-Strings)
 
@@ -188,7 +188,7 @@ Here is the list of functions available in _lispe_:
 
 [expm1 (val) returns high e to the requested power minus 1](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[exponential_distribution (nb alpha) Exponential distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[exponential_distribution: Exponential distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [extract: (extract e i1 (i2)), i2 is optional](https://github.com/naver/lispe/wiki/5.2-Functions#extract-extract-e-i1-i2-i2-is-optional)
 
@@ -236,9 +236,9 @@ Here is the list of functions available in _lispe_:
 
 [findall : (findall chaine chaine pos)](https://github.com/naver/lispe/wiki/5.2-Functions#findall-findall-chaine-chaine-pos)
 
-[fish_distribution (nb (alpha 1)) Fish_distribution (alpha = 1)](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[fish_distribution: Fish distribution (alpha = 1)](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
-[fisher_distribution (nb (alpha 1) (beta 1)) Fisher F-distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[fisher_distribution: Fisher F-distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [flatten: (flatten l)](https://github.com/naver/lispe/wiki/5.2-Functions#flatten-flatten-l)
 
@@ -266,11 +266,11 @@ Here is the list of functions available in _lispe_:
 
 [fwrite: (fwrite pathname data)](https://github.com/naver/lispe/wiki/5.2-Functions#fwrite-fwrite-pathname-data)
 
-[gamma_distribution (nb alpha beta) Gamma distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[gamma_distribution: Gamma distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [gcd v1 v2) Greater Common Diviso](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[geometric_distribution (nb (alpha 0.5)) Geometric_distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[geometric_distribution: Geometric distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [get_tokenizer_operators (rules), "%o" is associated with a set of operators](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
@@ -350,7 +350,7 @@ Here is the list of functions available in _lispe_:
 
 [logb (val) extracts the exponent of a number](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[lognormal_distribution (nb (alpha 0) (beta 1)) Lognormal_distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[lognormal_distribution: Lognormal distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [loop : (loop var liste instruction1 instruction2...)](https://github.com/naver/lispe/wiki/5.2-Functions#loop-loop-var-liste-instruction1-instruction2)
 
@@ -394,11 +394,11 @@ Here is the list of functions available in _lispe_:
 
 [nearbyint (val) returns the nearest integer using the current rounding method](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[negative_binomial_distribution (nb (alpha 1) (beta 0.5)) Negative binomial distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[negative_binomial_distribution: Negative binomial distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [ngrams (str nb)) Builds a lists of ngrams of size n](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[normal_distribution (nb (alpha 0) (beta 1)) Normal distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[normal_distribution: Normal distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [not : (not e)](https://github.com/naver/lispe/wiki/5.2-Functions#not-not-e)
 
@@ -446,13 +446,13 @@ Here is the list of functions available in _lispe_:
 
 [padding str c nb Pads the string str with c string up to nb characters](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[piecewise_constant_distribution (nb inter) Piecewise constant distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[piecewise_constant_distribution: Piecewise constant distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
-[piecewise_linear_distribution (nb inter) Piecewise linear distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[piecewise_linear_distribution: Piecewise linear distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [pipe : (pipe)](https://github.com/naver/lispe/wiki/5.2-Functions#pipe-pipe)
 
-[poisson_distribution (nb (alpha 1) Poisson distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[poisson_distribution: Poisson distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [pop : (pop e cle)](https://github.com/naver/lispe/wiki/5.2-Functions#pop-pop-e-cle)
 
@@ -674,7 +674,7 @@ Here is the list of functions available in _lispe_:
 
 [strings : (strings e)](https://github.com/naver/lispe/wiki/5.2-Functions#strings-strings-e)
 
-[student_distribution (nb (alpha 1)) Student T-Distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[student_distribution: Student T-Distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [swap : (swap l p1 (p2))](https://github.com/naver/lispe/wiki/5.2-Functions#swap--swap-lst-p1-p2)
 
@@ -758,7 +758,7 @@ Here is the list of functions available in _lispe_:
 
 [type : (type e)](https://github.com/naver/lispe/wiki/5.2-Functions#type-type-e)
 
-[uniform_distribution (nb (alpha 0) (beta 1)) Uniform discrete distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[uniform_distribution: Uniform discrete distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [unique: (unique lst)](https://github.com/naver/lispe/wiki/5.2-Functions#unique-unique-lst)
 
@@ -780,7 +780,7 @@ Here is the list of functions available in _lispe_:
 
 [weekday (date) weekday(): returns the day of the week](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
-[weibull_distribution (nb (alpha 1) (beta 1)) weibull distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
+[weibull_distribution: weibull distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
 [while : (while (condition) instruction1 instruction2 ...)](https://github.com/naver/lispe/wiki/5.2-Functions#while-while-condition-instruction1-instruction2-)
 
