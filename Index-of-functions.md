@@ -66,7 +66,7 @@ Here is the list of functions available in _lispe_:
 
 [chr (nb) Returns the Unicode character corresponding to the code 'nb'](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[chrono: creates a chrono objec](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[chrono: creates a chrono objec](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [clone: clone structure](https://github.com/naver/lispe/wiki/5.2-Functions#clone-struct)
 
@@ -120,9 +120,9 @@ Here is the list of functions available in _lispe_:
 
 [data: (data D1 D2 ..)](https://github.com/naver/lispe/wiki/5.2-Functions#data-define-data-structures)
 
-[date) Initializes a 'date' object](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[date Initializes a 'date' object](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
-[day (date (d -1)) day(int d): returns the day (d = -1) or changes it](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[day (date (d -1)) day(int d): returns the day (d = -1) or changes it](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [deaccentuate (str) Replaces accented letters with their non-accented form](https://github.com/naver/lispe/wiki/5.8-Strings)
 
@@ -284,7 +284,7 @@ Here is the list of functions available in _lispe_:
 
 [heap: (heap comparison v1 v2...)](https://github.com/naver/lispe/wiki/5.2-Functions#heap-heap-comparison-v1-v2-)
 
-[hour (date (d -1)) hour(int d): returns the time (d = -1) or changes it](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[hour (date (d -1)) hour(int d): returns the time (d = -1) or changes it](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [iabs (val) calculates the absolute value of an integer](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
@@ -380,11 +380,11 @@ Here is the list of functions available in _lispe_:
 
 [minmax : (minmax a1 a2 a3) / (minmax '(e1 e2 e3))](https://github.com/naver/lispe/wiki/5.2-Functions#minmax-min-a1-a2-a3--minmax-e1-e2-e3)
 
-[minute (date (d -1)) minute(int d): returns the minute (d = -1) or changes it](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[minute (date (d -1)) minute(int d): returns the minute (d = -1) or changes it](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [mloop : (mloop (x1 x2 x3...) c1 c2 c3... instructions)](https://github.com/naver/lispe/wiki/5.2-Functions#mloop--mloop-x1-x2-x3-c1-c2-c3-instructions)
 
-[month (date (d -1)) month(int d): returns the month (d = -1) or modifies it](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[month (date (d -1)) month(int d): returns the month (d = -1) or modifies it](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [ncheck: (ncheck CONDITION ELSE I1 I2..)](https://github.com/naver/lispe/wiki/5.2-Functions#ncheck-ncheck-condition-else_i-i1in)
 
@@ -550,7 +550,7 @@ Here is the list of functions available in _lispe_:
 
 [scanlist : (scanlist action let)](https://github.com/naver/lispe/wiki/5.2-Functions#scanlist-scanlist-action-lst)
 
-[second (date (d -1)) second(int d): returns the second (d = -1) or modifies it](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[second (date (d -1)) second(int d): returns the second (d = -1) or modifies it](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [segment (str (point) Splits the string into a list of tokens](https://github.com/naver/lispe/wiki/5.8-Strings)
 
@@ -574,7 +574,7 @@ Here is the list of functions available in _lispe_:
 
 [set_tokenizer_rules (rules lst), change the rules in memory to a new ensemble. Rules are then recompiled on the fly](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
-[setdate(y (m -1) (d -1) (H -1) (M -1) (S -1)) setdate(y,m,d,H,M,S): Creates a date from its compasantes (-1 for the default value)](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[setdate(y (m -1) (d -1) (H -1) (M -1) (S -1)) setdate(y,m,d,H,M,S): Creates a date from its compasantes (-1 for the default value)](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [setenv (name value) Creates or modifies an environment variable](https://github.com/naver/lispe/wiki/5.6-System-Functions)
 
@@ -778,7 +778,7 @@ Here is the list of functions available in _lispe_:
 
 [waiton: (waiton key)](https://github.com/naver/lispe/wiki/5.2-Functions#waiton-waiton-key)
 
-[weekday (date) weekday(): returns the day of the week](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[weekday (date) weekday(): returns the day of the week](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [weibull_distribution (nb (alpha 1) (beta 1)) weibull distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
@@ -818,9 +818,9 @@ Here is the list of functions available in _lispe_:
 
 [xor : Exclusive Boolean or](https://github.com/naver/lispe/wiki/5.2-Functions#xor-or-boolean-exclusive)
 
-[year (date (d -1)) year(int d): returns the year (d = -1) or modifies it](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[year (date (d -1)) year(int d): returns the year (d = -1) or modifies it](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
-[yearday (date) yearday(): returns the number of the day in the year](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[yearday (date) yearday(): returns the number of the day in the year](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [zerop : returns true if value is zero](https://github.com/naver/lispe/wiki/5.2-Functions#zerop-checks-if-a-value-is-zero)
 
