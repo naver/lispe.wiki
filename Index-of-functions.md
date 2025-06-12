@@ -154,7 +154,13 @@ Here is the list of functions available in _lispe_:
 
 [dictionaryn: creates a dictionary indexes on numbers](https://github.com/naver/lispe/wiki/5.2-Functions#dictionaryn-dictionary-indexed-on-numbers)
 
-[dictionarytree: creates a dictionary ordered on strings](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytree-dictionary-indexed-on-sorted-strings[dictionarytreei: creates a dictionary ordered on integers](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytreei-dictionary-indexed-on-sorted-integers[dictionarytreen: creates a dictionary ordered on numbers](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytreen-dictionary-indexed-on-sorted-numbers[discrete_distribution (nb list) Discrete distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[dictionarytree: creates a dictionary ordered on strings](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytree-dictionary-indexed-on-sorted-strings)
+
+[dictionarytreei: creates a dictionary ordered on integers](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytreei-dictionary-indexed-on-sorted-integers)
+
+[dictionarytreen: creates a dictionary ordered on numbers](https://github.com/naver/lispe/wiki/5.2-Functions#dictionarytreen-dictionary-indexed-on-sorted-numbers)
+
+[discrete_distribution (nb list) Discrete distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [digitp (str) Checks if the string contains only digits](https://github.com/naver/lispe/wiki/5.8-Strings)
 
