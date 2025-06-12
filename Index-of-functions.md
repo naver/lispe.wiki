@@ -66,7 +66,7 @@ Here is the list of functions available in _lispe_:
 
 [chr (nb) Returns the Unicode character corresponding to the code 'nb'](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[chrono) : creates a chrono objec](https://github.com/naver/lispe/wiki/5.6-System-Functions)
+[chrono: creates a chrono objec](https://github.com/naver/lispe/wiki/5.6-System-Functions)
 
 [clone: clone structure](https://github.com/naver/lispe/wiki/5.2-Functions#clone-struct)
 
@@ -88,7 +88,7 @@ Here is the list of functions available in _lispe_:
 
 [containervalues : (containervalues dict)](https://github.com/naver/lispe/wiki/5.2-Functions#containervalues-containervalues-dict)
 
-[convert_in_base "100100" 2 true) ; yields 36, in this case the initial value is in base ](https://github.com/naver/lispe/wiki/5.8-Strings)
+[convert_in_base](https://github.com/naver/lispe/wiki/5.8-Strings)
 
 [convert_in_base 36 2) ; yields 10010](https://github.com/naver/lispe/wiki/5.8-Strings)
 
