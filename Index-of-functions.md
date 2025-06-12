@@ -272,9 +272,9 @@ Here is the list of functions available in _lispe_:
 
 [geometric_distribution (nb (alpha 0.5)) Geometric_distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[get_tokenizer_operators (rules), "%o" is associated with a set of operators](https://github.com/naver/lispe/wiki/5.8-Strings)
+[get_tokenizer_operators (rules), "%o" is associated with a set of operators](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
-[get_tokenizer_rules (rules), returns a vector of all rules in memory](https://github.com/naver/lispe/wiki/5.8-Strings)
+[get_tokenizer_rules (rules), returns a vector of all rules in memory](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
 [getenv (name) Retrieves the value of an environment variable](https://github.com/naver/lispe/wiki/5.6-System-Functions)
 
@@ -570,9 +570,9 @@ Here is the list of functions available in _lispe_:
 
 [set@@@ : same as _setshape_](https://github.com/naver/lispe/wiki/5.2-Functions#setshape-setshape-container-shape-k1-k2-k3kn-value)
 
-[set_tokenizer_operators (rules a_set), modify the set of operators with which "%o" is associated](https://github.com/naver/lispe/wiki/5.8-Strings)
+[set_tokenizer_operators (rules a_set), modify the set of operators with which "%o" is associated](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
-[set_tokenizer_rules (rules lst), change the rules in memory to a new ensemble. Rules are then recompiled on the fly](https://github.com/naver/lispe/wiki/5.8-Strings)
+[set_tokenizer_rules (rules lst), change the rules in memory to a new ensemble. Rules are then recompiled on the fly](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
 [setdate(y (m -1) (d -1) (H -1) (M -1) (S -1)) setdate(y,m,d,H,M,S): Creates a date from its compasantes (-1 for the default value)](https://github.com/naver/lispe/wiki/5.6-System-Functions)
 
@@ -708,11 +708,11 @@ Here is the list of functions available in _lispe_:
 
 [tokenize (rules str (types)), tokenize a string using a specific tokenizer, can also returns the type of each element](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[tokenizer (), returns a copy of the main tokenizer](https://github.com/naver/lispe/wiki/5.8-Strings)
+[tokenizer (), returns a copy of the main tokenizer](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
-[tokenizer_display (rules), display the rules as indented automata](https://github.com/naver/lispe/wiki/5.8-Strings)
+[tokenizer_display (rules), display the rules as indented automata](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
-[tokenizer_main (), returns the main tokenizer of LispE, which used to tokenize LispE code](https://github.com/naver/lispe/wiki/5.8-Strings)
+[tokenizer_main (), returns the main tokenizer of LispE, which used to tokenize LispE code](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
 [trace : (trace bool)](https://github.com/naver/lispe/wiki/5.2-Functions#trace-trace-bool)
 
