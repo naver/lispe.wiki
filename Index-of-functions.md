@@ -88,35 +88,31 @@ Here is the list of functions available in _lispe_:
 
 [containervalues : (containervalues dict)](https://github.com/naver/lispe/wiki/5.2-Functions#containervalues-containervalues-dict)
 
-[convert_in_base](https://github.com/naver/lispe/wiki/5.8-Strings)
-
-[convert_in_base 36 2) ; yields 10010](https://github.com/naver/lispe/wiki/5.8-Strings)
-
-[convert_in_base value base (convert_from](https://github.com/naver/lispe/wiki/5.8-Strings)
+[convert_in_base value base](https://github.com/naver/lispe/wiki/5.8-Strings)
 
 [cos (val) calculates the cosine](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [cosh (val) calculates the hyperbolic cosine](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[cosine (val1 val2) computes the cosine similarity between val1 and val2, both should be either floats or numbers and have the same size](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[cosine (val1 val2) cosine similarity](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [count object sub pos](https://github.com/naver/lispe/wiki/5.2-Functions#count-count-o-u-pos)
 
-[curl () Create a 'curl' object](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl: Create a 'curl' object](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_execute (crl (filename)) Execution with storage in a file](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl_execute](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_options (crl str data) Initialisation of an option](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl_options](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_passwrd (crl user pswd) Username and password](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl_passwrd](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_proxy (crl str) Setting a proxy](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl_proxy](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_set_function (crl function data) set a callback function with some data](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl_set_function](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_set_headers (crl data)) set the header values for option CURLOPT_HTTPHEADER](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
+[curl_set_headers](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_url (crl str (filename)) Loading an URL](https://github.com/naver/lispe/wiki/5.16-cURL-Library))
+[curl_url](https://github.com/naver/lispe/wiki/5.16-cURL-Library))
 
 [cutlist list size](https://github.com/naver/lispe/wiki/5.2-Functions#cutlist-cutlist-lst-size)
 
