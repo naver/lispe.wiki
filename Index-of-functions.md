@@ -112,7 +112,7 @@ Here is the list of functions available in _lispe_:
 
 [curl_set_headers](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
-[curl_url](https://github.com/naver/lispe/wiki/5.16-cURL-Library))
+[curl_url](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
 [cutlist list size](https://github.com/naver/lispe/wiki/5.2-Functions#cutlist-cutlist-lst-size)
 
