@@ -192,9 +192,9 @@ Here is the list of functions available in _lispe_:
 
 [extract: (extract e i1 (i2)), i2 is optional](https://github.com/naver/lispe/wiki/5.2-Functions#extract-extract-e-i1-i2-i2-is-optional)
 
-[extreme_value_distribution (nb (alpha 0) (beta 1)) Extreme Value distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[extreme_value_distribution: Extreme Value distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[f_ frm) ; "frm" is a string where variables can be inserted into {..} sections as in Python f".."](https://github.com/naver/lispe/wiki/5.8-Strings)
+[f_: same as as in Python f".."](https://github.com/naver/lispe/wiki/5.8-Strings)
 
 [fabs (val) calculates the absolute value of a float](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
