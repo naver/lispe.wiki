@@ -706,7 +706,7 @@ Here is the list of functions available in _lispe_:
 
 [to_tensor: (to_tensor object)](https://github.com/naver/lispe/wiki/5.2-Functions#to_tensor)
 
-[tokenize (rules str (types)), tokenize a string using a specific tokenizer, can also returns the type of each element](https://github.com/naver/lispe/wiki/5.8-Strings)
+[tokenize (rules str (types)), tokenize a string using a specific tokenizer, can also returns the type of each element](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
 [tokenizer (), returns a copy of the main tokenizer](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
