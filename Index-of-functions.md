@@ -610,15 +610,15 @@ Here is the list of functions available in _lispe_:
 
 [slice list size](https://github.com/naver/lispe/wiki/5.2-Functions#slice-slice-lst-size)
 
-[socket_blocking (sock flag) if 'flag' is true the socket works in 'blocking' mode otherwise in 'non blocking' mode](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_blocking](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_close (sock (socketClientId -1)) Close a socket. On the server side if 'socketClientId' is provided (it is the value returned by wait()) it closes the client socket otherwise it closes the current socket.](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_close](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [socket_connect (hostname port) connect to the server](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_create (port nblients (hostname)) create a server if hostname is omitted then the local hostname is used](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_create (port nblients (hostname)) create a server](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_get (sock (socketClientId -1)) get one character from a socket in a non Tamgu environment. On the server side 'socketClientId' is the value returned by 'wait()'. Use 'get()' on the client side](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_get (sock (socketClientId -1)) get one character from a socket](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [socket_gethostname (sock) return the current host name](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
@@ -626,17 +626,17 @@ Here is the list of functions available in _lispe_:
 
 [socket_port (sock) return the current port number](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_read (sock (socketClientId -1)) read a string on a socket. On the server side 'socketClientId' is the value returned by 'wait()'. Use 'read()' on the client side](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_read (sock (socketClientId -1)) read a string on a socket](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_receive (sock nb (socketClientId -1)) read a string on a socket in a raw environment. On the server side 'socketClientId' is the value returned by 'wait()'. Use 'receive()' on the client side](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_receive (sock nb (socketClientId -1)) read a string on a socket in a raw environment](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_send (sock str (socketClientId -1)) write the string s on the socket in a non Tamgu environment. On the server side num is the value returned by wait()'. Use 'send(string s)' on the client side](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_send (sock str (socketClientId -1)) write the string s on the socket](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [socket_settimeout (sock tm) Set a time out of 't' seconds on the socket](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [socket_wait (sock) wait for a client to connect and returns its socket id](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
-[socket_write (sock str (socketClientId -1)) write the string s on the socket. On the server side num is the value returned by wait()'. Use 'write(s)' on the client side](https://github.com/naver/lispe/wiki/5.12-Sockets)
+[socket_write (sock str (socketClientId -1)) write the string s on the socket](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
 [sort : (sort a list)](https://github.com/naver/lispe/wiki/5.2-Functions#sort-sort-comparator-list)
 
@@ -646,21 +646,21 @@ Here is the list of functions available in _lispe_:
 
 [splite (str fnd) Same as split but keeps the empty strings](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[sqlite_begin (sqlitev mode) to enter commit mode: default mode is DEFERRED other modes are: IMMEDIATE and EXCLUSIVE](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+[sqlite_begin (sqlitev mode) enters commit mode](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
 [sqlite_close (sqlitev) close a database](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
-[sqlite_commit (sqlitev) the SQL command are then processed. It should finish a series of commands initiated with a begin](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+[sqlite_commit (sqlitev) Processing SQL commands](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
-[sqlite_create (sqlitev table (() args)) create a table in a database with the arguments tablename,col1,col2:(create sql "table1" "name TEXT PRIMARY KEY")](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+[sqlite_create (sqlitev table (() args)) create a table](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
-[sqlite_execute (sqlitev command) execute a raw sql command.](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+[sqlite_execute (sqlitev command) execute a raw sql command](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
-[sqlite_insert (sqlitev table (() columns)) insert a line in a table: (insert sql "table1" "name" nm "age" i)](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+[sqlite_insert (sqlitev table (() columns)) insert a line in a table](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
 [sqlite_open (sqlitev dbname) open a database](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
-[sqlite_process (sqlitev command) process a sql command with results handled in a 'loop'](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
+[sqlite_process (sqlitev command) process a sql command in a 'loop'](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
 [sqlite_run (sqlitev command) execute a sql command](https://github.com/naver/lispe/wiki/5.14-SQLite-Library)
 
