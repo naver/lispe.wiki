@@ -524,21 +524,21 @@ Here is the list of functions available in _lispe_:
 
 [rfind : (find chaine subch)](https://github.com/naver/lispe/wiki/5.2-Functions#rfind-find-chaine-subch)
 
-[rgx (exp (str)) Create a regular expression from a string](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx (exp (str)) Create a regular expression from a string](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_find (exp str (pos 0)) Searches in 'str' the sub-string that matches the regular expression from 'pos'](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_find (exp str (pos 0)) Searches in 'str' the sub-string that matches the regular expression from 'pos'](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_find_i (exp str (pos 0)) Returns the positions in 'str' of the sub-string that matches the regular expression from 'pos'](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_find_i (exp str (pos 0)) Returns the positions in 'str' of the sub-string that matches the regular expression from 'pos'](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_findall (exp str (pos 0)) Searches in 'str' all the sub-strings that matches the regular expression.](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_findall (exp str (pos 0)) Searches in 'str' all the sub-strings that matches the regular expression.](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_findall_i (exp str (pos 0)) Returns the positions in 'str' of all the sub-strings that matches the regular expression.](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_findall_i (exp str (pos 0)) Returns the positions in 'str' of all the sub-strings that matches the regular expression.](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_match (exp str) Checks that 'str' matches the regular expression](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_match (exp str) Checks that 'str' matches the regular expression](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_replace (exp str rep) Replaces 'str' by 'rep' via a regular expression](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_replace (exp str rep) Replaces 'str' by 'rep' via a regular expression](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
-[rgx_split (exp str) Split 'str' via a regular expression](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions)
+[rgx_split (exp str) Split 'str' via a regular expression](https://github.com/naver/lispe/wiki/5.9-Regular-Expressions#lispe-regular-expressions)
 
 [right (str nb) Returns the last 'n' characters on the right](https://github.com/naver/lispe/wiki/5.8-Strings)
 
