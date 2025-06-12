@@ -212,7 +212,7 @@ Here is the list of functions available in _lispe_:
 
 [file_getchar (stream) Read one UTF8 character at a time](https://github.com/naver/lispe/wiki/5.7-Files)
 
-[file_getstruct (stream o c) Read an embedded structure in the file that starts at openning character 'o' and stops at closing character 'c'). It returns 'nil' when no more structure has been found](https://github.com/naver/lispe/wiki/5.7-Files)
+[file_getstruct (stream o c) Read an embedded structure](https://github.com/naver/lispe/wiki/5.7-Files)
 
 [file_read (stream (nb -1)) Read the whole file at once or nb characters](https://github.com/naver/lispe/wiki/5.7-Files)
 
@@ -220,7 +220,7 @@ Here is the list of functions available in _lispe_:
 
 [file_readlist (stream) Read the whole file and store each line in a list](https://github.com/naver/lispe/wiki/5.7-Files)
 
-[file_seek (stream nb (offset 0)) Positions the head at nb. offset are: 0 (from beginning), 1 (from current position) or 2 (end)](https://github.com/naver/lispe/wiki/5.7-Files)
+[file_seek (stream nb (offset 0)) Positions the head at nb](https://github.com/naver/lispe/wiki/5.7-Files)
 
 [file_tell (stream) Returns the current position in the stream](https://github.com/naver/lispe/wiki/5.7-Files)
 
@@ -252,7 +252,7 @@ Here is the list of functions available in _lispe_:
 
 [fopen: (fopen pathname op)](https://github.com/naver/lispe/wiki/5.2-Functions#fopen-fopen-pathname-op)
 
-[format str e1 e2 ... e9) str must contains variables of the form: %I where 1 <= i <= 9, which will be replaced with their corresponding element.](https://github.com/naver/lispe/wiki/5.8-Strings)
+[format str e1 e2 ... e9](https://github.com/naver/lispe/wiki/5.8-Strings)
 
 [fputchars: (fputchars fe str)](https://github.com/naver/lispe/wiki/5.2-Functions#fputchars-fputchar-fe-str)
 
@@ -278,9 +278,9 @@ Here is the list of functions available in _lispe_:
 
 [getenv (name) Retrieves the value of an environment variable](https://github.com/naver/lispe/wiki/5.6-System-Functions)
 
-[getstruct (str o c (pos)) Read an embedded structure in a string that starts at openning character 'o' and stops at closing character, from position 'pos'](https://github.com/naver/lispe/wiki/5.8-Strings)
+[getstruct (str o c (pos)) Read an embedded structure](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[hcf v1 v2) Higher Common Facto](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[hcf v1 v2) Higher Common Factor](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [heap: (heap comparison v1 v2...)](https://github.com/naver/lispe/wiki/5.2-Functions#heap-heap-comparison-v1-v2-)
 
@@ -324,7 +324,7 @@ Here is the list of functions available in _lispe_:
 
 [let : (let ((v1 val1)..(vn valn)) i1..in)](https://github.com/naver/lispe/wiki/5.2-Functions#let-let--var1-value1--varn-valuen-i1in)
 
-[lgamma (val) calculates the natural logarithm of the absolute value of the gamma function](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[lgamma (val) natural logarithm](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [link: (link str atom)](https://github.com/naver/lispe/wiki/5.2-Functions#link-link-str-atom)
 
@@ -344,9 +344,9 @@ Here is the list of functions available in _lispe_:
 
 [log10 (val) calculates the logarithmic decimal (base 10)](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[log1p (val) calculates the natural logarithm (in base e) of 1 plus the given number](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[log1p (val) natural logarithm in base e](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[log2 (val) calculates the binary logarithm (base 2)](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
+[log2 (val) calculates the binary logarithm](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
 [logb (val) extracts the exponent of a number](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
