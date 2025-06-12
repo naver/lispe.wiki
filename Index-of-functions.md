@@ -718,11 +718,11 @@ Here is the list of functions available in _lispe_:
 
 [transducer ((filename)) create a transducer object](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_add (trans value (normalize true) (latintable 1)) add a dictionary to the automaton](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_add: add a dictionary to the automaton](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_build (trans inputfile outputfile (normalize true) (latintable 1)) Build a transducer file out of a text file containing on the first line surface form, then on next line lemma+features](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_build: Build a transducer file out of a text file](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_compilergx (trans (regular nil) (vector nil) (name nil)) Compile a regular expression combined with a vector and store it with name. If no parameters compile the 'regular' expressions for numbers.](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_compilergx: Compile a regular expression](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
 [transducer_factorize (trans) factorize the arcs and states of the automaton.](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
@@ -730,13 +730,13 @@ Here is the list of functions available in _lispe_:
 
 [transducer_load (trans filename) Load a transducer](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_lookdown (trans word (lemma 0)) lookdow for the surface form matching a word+pos+features. lemma is optional: if set to 1 or 2 then the string to look for is only a lemma. If set to 2, it also returns the features with the surface form](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_lookdown: lookdow for the surface form](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_lookup (trans word (threshold 0) (flags 0)) lookup for a word with a threshold and flags](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_lookup: lookup for a word with a threshold and flags](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_parse (trans sentence (option 0) (threshold 0) (flags 0)) parse a sentence based on lexicon content](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_parse: parse a sentence based on lexicon content](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
-[transducer_store (trans name (normalize true) (latintable 1)) store an automaton](https://github.com/naver/lispe/wiki/5.15-Transducer)
+[transducer_store: store an automaton](https://github.com/naver/lispe/wiki/5.15-Transducer)
 
 [tree: (tree k v k v kv)](https://github.com/naver/lispe/wiki/5.2-Functions#tree-dictionary-indexed-on-sorted-strings)
 
