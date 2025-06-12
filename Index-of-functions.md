@@ -66,7 +66,7 @@ Here is the list of functions available in _lispe_:
 
 [chr (nb) Returns the Unicode character corresponding to the code 'nb'](https://github.com/naver/lispe/wiki/5.8-Strings)
 
-[chrono: creates a chrono objec](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
+[chrono: creates a chrono object](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [clone: clone structure](https://github.com/naver/lispe/wiki/5.2-Functions#clone-struct)
 
