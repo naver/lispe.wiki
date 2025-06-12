@@ -306,11 +306,11 @@ Here is the list of functions available in _lispe_:
 
 [join: (join l sep)](https://github.com/naver/lispe/wiki/5.2-Functions#join-join-l-sep)
 
-[json (element) Returns the element as a JSON string](https://github.com/naver/lispe/wiki/5.8-Strings)
+[json (element) Returns the element as a JSON string](https://github.com/naver/lispe/wiki/5.8-Strings#json-instructions)
 
-[json_parse (str) Compile a JSON string](https://github.com/naver/lispe/wiki/5.8-Strings)
+[json_parse (str) Compile a JSON string](https://github.com/naver/lispe/wiki/5.8-Strings#json-instructions)
 
-[json_read (filename) Reads a JSON file](https://github.com/naver/lispe/wiki/5.8-Strings)
+[json_read (filename) Reads a JSON file](https://github.com/naver/lispe/wiki/5.8-Strings#json-instructions)
 
 [keys@: (keys@ dictionary)](https://github.com/naver/lispe/wiki/5.2-Functions#keys-keys-dict)
 
