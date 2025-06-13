@@ -574,7 +574,7 @@ Here is the list of functions available in _lispe_:
 
 [set_tokenizer_rules (rules lst), change the rules in memory to a new ensemble. Rules are then recompiled on the fly](https://github.com/naver/lispe/wiki/5.8-Strings#rule-tokenization)
 
-[setdate(y (m -1) (d -1) (H -1) (M -1) (S -1)) setdate(y,m,d,H,M,S): Creates a date from its compasantes (-1 for the default value)](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
+[setdate(y,m,d,H,M,S): Creates a date](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
 [setenv (name value) Creates or modifies an environment variable](https://github.com/naver/lispe/wiki/5.6-System-Functions)
 
