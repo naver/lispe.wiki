@@ -884,7 +884,7 @@ Here is the list of functions available in _lispe_:
 
 [iota](https://github.com/naver/lispe/wiki/5.3-A-la-APL#iota-iota0--0-list-of-consecutive-numerical-values)
 
-[irank: (irank m D1 D2...)](https://github.com/naver/lispe/wiki/5.3-A-la-APL#irank-d1-d2)
+[irank@: (irank@ m D1 D2...)](https://github.com/naver/lispe/wiki/5.3-A-la-APL#irank-d1-d2)
 
 [ludcmp](https://github.com/naver/lispe/wiki/5.3-A-la-APL#ludcmp-m)
 
@@ -894,7 +894,7 @@ Here is the list of functions available in _lispe_:
 
 [outer product](https://github.com/naver/lispe/wiki/5.3-A-la-APL#--outer-product)
 
-[rank: (rank m D1 D2...)](https://github.com/naver/lispe/wiki/5.3-A-la-APL#-rank-m-d1-d2)
+[rank@: (rank@ m D1 D2...)](https://github.com/naver/lispe/wiki/5.3-A-la-APL#-rank-m-d1-d2)
 
 [reduce: (reduce op lst)](https://github.com/naver/lispe/wiki/5.3-A-la-APL#reduce-)
 
