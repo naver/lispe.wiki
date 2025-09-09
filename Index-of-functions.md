@@ -118,7 +118,7 @@ Here is the list of functions available in _lispe_:
 
 [cyclicp: (cyclicp e)](https://github.com/naver/lispe/wiki/5.2-Functions#cyclicp-cyclicp-e)
 
-[data: (data D1 D2 ..)](https://github.com/naver/lispe/wiki/5.2-Functions#data-define-data-structures)
+[data@: (data@ D1 D2 ..)](https://github.com/naver/lispe/wiki/5.2-Functions#data-define-data-structures)
 
 [date Initializes a 'date' object](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
@@ -294,7 +294,7 @@ Here is the list of functions available in _lispe_:
 
 [in : (in e o pos)](https://github.com/naver/lispe/wiki/5.2-Functions#in-in-e-o-pos)
 
-[input](https://github.com/naver/lispe/wiki/5.2-Functions#input)
+[input@](https://github.com/naver/lispe/wiki/5.2-Functions#input@)
 
 [insert : (insert l e idx)](https://github.com/naver/lispe/wiki/5.2-Functions#insert-insert-l-e-idx)
 
