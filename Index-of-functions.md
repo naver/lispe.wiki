@@ -368,7 +368,7 @@ Here is the list of functions available in _lispe_:
 
 [mark: (mark l B) marks lists for controlling infinite loops](https://github.com/naver/lispe/wiki/5.2-Functions#mark)
 
-[mask : (mask Bools LTRUE LFALSE)](https://github.com/naver/lispe/wiki/5.2-Functions#mask-mask-boolean_list-list_if_true-list_if_false)
+[mask@ : (mask@ Bools LTRUE LFALSE)](https://github.com/naver/lispe/wiki/5.2-Functions#mask-mask-boolean_list-list_if_true-list_if_false)
 
 [max : (max a1 a2 a3) / (max '(e1 e2 e3))](https://github.com/naver/lispe/wiki/5.2-Functions#max-max-a1-a2-a3--max-e1-e2-e3)
 
