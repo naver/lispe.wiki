@@ -68,6 +68,8 @@ Here is the list of functions available in _lispe_:
 
 [chrono: creates a chrono object](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
+[class : (class name args ..)](https://github.com/naver/lispe/wiki/5.2-Functions#classes)
+
 [clone: clone structure](https://github.com/naver/lispe/wiki/5.2-Functions#clone-struct)
 
 [command (cmd) Executes a system command and returns the result as a list](https://github.com/naver/lispe/wiki/5.6-System-Functions)
@@ -583,6 +585,10 @@ Here is the list of functions available in _lispe_:
 [seth : (seth label value)](https://github.com/naver/lispe/wiki/5.2-Functions#seth-set-a-value-in-the-common-thread-space)
 
 [setq : (setq label value)](https://github.com/naver/lispe/wiki/5.2-Functions#setq-setq-label-valeur)
+
+[setqv : (setqv label value)](https://github.com/naver/lispe/wiki/5.2-Functions#setqv)
+
+[setqi : (setqi label value)](https://github.com/naver/lispe/wiki/5.2-Functions#setqi)
 
 [setrange : modify container between position b e](https://github.com/naver/lispe/wiki/5.2-Functions#setrange-setrange-container-beg-end-value)
 
