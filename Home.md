@@ -66,6 +66,7 @@
 * [6.18 Handling strings in WASM](https://github.com/naver/lispe/wiki/6.18-Handling-strings-in-WASM-without-burning-yourself)
 * [6.19 LispE isn't exactly your granny's Lisp](https://github.com/naver/lispe/wiki/6.19-LispE-isn't-exactly-your-granny's-Lisp)
 * [6.20 Conway Game of Life](https://github.com/naver/lispe/wiki/6.20-Conway-Game-of-Life-in-LispE)
+* [6.21 Classes](https://github.com/naver/lispe/wiki/6.21-Classes)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
 
