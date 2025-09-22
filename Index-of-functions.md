@@ -138,7 +138,7 @@ Here is the list of functions available in _lispe_:
 
 [defprol: à la Prolog pattern function definition](https://github.com/naver/lispe/wiki/5.2-Functions#defprol-defprol-label-param1-param2-code)
 
-[defspace: defines a space](https://github.com/naver/lispe/wiki/5.2-Functions#defspace-defspace-name-)
+[defspace: defines a space](https://github.com/naver/lispe/wiki/5.2-Functions#defspace-defspace-namespace-)
 
 [defun: Function definition](https://github.com/naver/lispe/wiki/5.2-Functions#defun-defun-label-param1-param2-code)
 
