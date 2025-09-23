@@ -68,7 +68,7 @@ Here is the list of functions available in _lispe_:
 
 [chrono: creates a chrono object](https://github.com/naver/lispe/wiki/5.6-System-Functions#date-and-chrono)
 
-[class : (class name args ..)](https://github.com/naver/lispe/wiki/5.2-Functions#classes)
+[class@ : (class name args ..)](https://github.com/naver/lispe/wiki/5.2-Functions#classes)
 
 [clone: clone structure](https://github.com/naver/lispe/wiki/5.2-Functions#clone-struct)
 
