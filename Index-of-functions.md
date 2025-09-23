@@ -260,6 +260,7 @@ Here is the list of functions available in _lispe_:
 
 [fread: (fread pathname)](https://github.com/naver/lispe/wiki/5.2-Functions#fread-fread-pathname)
 
+[from@ : class derivation of mother class function call](https://github.com/naver/lispe/wiki/5.2-Functions#from-class-derivation-or-method-access)
 [fseek: (fseek fe pos)](https://github.com/naver/lispe/wiki/5.2-Functions#fseek-fseek-fe-pos)
 
 [fsize: (fsize fe)](https://github.com/naver/lispe/wiki/5.2-Functions#fsize-fsize-pathnamefe)
