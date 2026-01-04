@@ -592,6 +592,8 @@ Here is the list of functions available in _lispe_:
 
 [setqi : (setqi label value)](https://github.com/naver/lispe/wiki/5.2-Functions#setqi)
 
+[setq= : (setq= label value)](https://github.com/naver/lispe/wiki/5.2-Functions#setq)
+
 [setrange : modify container between position b e](https://github.com/naver/lispe/wiki/5.2-Functions#setrange-setrange-container-beg-end-value)
 
 [setshape : (setshape container shape k1...kn value)](https://github.com/naver/lispe/wiki/5.2-Functions#setshape-setshape-container-shape-k1-k2-k3kn-value)
