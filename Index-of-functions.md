@@ -298,7 +298,7 @@ Here is the list of functions available in _lispe_:
 
 [in : (in e o pos)](https://github.com/naver/lispe/wiki/5.2-Functions#in-in-e-o-pos)
 
-[input@](https://github.com/naver/lispe/wiki/5.2-Functions#input@)
+[input@](https://github.com/naver/lispe/wiki/5.2-Functions#input)
 
 [insert : (insert l e idx)](https://github.com/naver/lispe/wiki/5.2-Functions#insert-insert-l-e-idx)
 
