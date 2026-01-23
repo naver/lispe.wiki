@@ -18,7 +18,7 @@ Here is the list of functions available in _lispe_:
 
 [andvalue: (andvalue cond1 cond2 value)](https://github.com/naver/lispe/wiki/5.2-Functions#andvalue-andvalue-cond1-cond2-value)
 
-[apply: (apply fonc a1 a2...)](https://github.com/naver/lispe/wiki/5.2-Functions#apply-apply-fonc-a1-a2)
+[apply: (apply fonc a1 a2...)](https://github.com/naver/lispe/wiki/5.2-Functions#apply-apply-fonc-list)
 
 [asin (val) calculates the sine arc](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
