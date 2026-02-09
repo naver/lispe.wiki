@@ -448,7 +448,9 @@ Here is the list of functions available in _lispe_:
 
 [over: (over 'function lst)](https://github.com/naver/lispe/wiki/5.2-Functions#over-over-function-list)
 
-[padding str c nb Pads the string str with c string up to nb characters](https://github.com/naver/lispe/wiki/5.8-Strings)
+[padding str c nb: Pads the string str with c string up to nb characters](https://github.com/naver/lispe/wiki/5.8-Strings)
+
+[pattern@ : applies a pattern to an element](https://github.com/naver/lispe/wiki/5.2-Functions#pattern-pattern-pattern-element)
 
 [piecewise_constant_distribution: Piecewise constant distribution ](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
