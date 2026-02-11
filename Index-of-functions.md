@@ -24,6 +24,8 @@ Here is the list of functions available in _lispe_:
 
 [asinh (val) calculates the hyperbolic sine arc](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
+[asyncjs](https://github.com/naver/lispe/wiki/5.2-Functions#asyncjs)
+
 [at: (see @)](https://github.com/naver/lispe/wiki/5.2-Functions#at-at-container-k1-k2-k3kn)
 
 [atan (val) calculates the tangent arc](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
