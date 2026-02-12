@@ -49,6 +49,7 @@
   * [6.1.2 defpred & defprol: Predicate Functions](https://github.com/naver/lispe/wiki/6.1.2-Predicate-Functions)
   * [6.1.3 defmacro: Macro Functions](https://github.com/naver/lispe/wiki/6.1.3-Macro-Functions)
   * [6.1.4 PREDIBAG: Predicate-Based Agent](https://github.com/naver/lispe/wiki/6.1.4-PREDIBAG:-Predicate%E2%80%90Based-Agent)
+  * [6.1.5 PREDIBAG in a Browser](https://github.com/naver/lispe/wiki/6.1.5-PREDIBAG-in-the-Browser)
 * [6.2 Functions on List](https://github.com/naver/lispe/wiki/6.2-Functions-on-List)
 * [6.3 Threads](https://github.com/naver/lispe/wiki/6.3-Threads)
 * [6.5 Bridging with Python](https://github.com/naver/lispe/wiki/6.5-Bridging-with-Python)
