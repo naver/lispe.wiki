@@ -48,7 +48,7 @@ Here is the list of functions available in _lispe_:
 
 [bodies: (bodies name)](https://github.com/naver/lispe/wiki/5.2-Functions#bodies-bodies-name)
 
-[boundp: (boundp e)](https://github.com/naver/lispe/wiki/5.2-Functions#boundp-boundp-e)
+[boundp: (boundp e)](https://github.com/naver/lispe/wiki/5.2-Functions#boundp-boundp-a)
 
 [bread: (bread pathname)](https://github.com/naver/lispe/wiki/5.2-Functions#bread)
 
