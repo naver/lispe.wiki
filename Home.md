@@ -71,6 +71,7 @@
 * [6.20 Conway Game of Life](https://github.com/naver/lispe/wiki/6.20-Conway-Game-of-Life-in-LispE)
 * [6.21 Classes](https://github.com/naver/lispe/wiki/6.21-Classes)
 * [6.22 Transpiling From Python into LispE](https://github.com/naver/lispe/wiki/6.22-Transpiling-Python-into-LispE)
+* [6.23 De-bloating Javascript](https://github.com/naver/lispe/wiki/6.23-De%E2%80%90bloating-Javascript)
 
 [7. As a Shell](https://github.com/naver/lispe/wiki/7.-Shell)
 
