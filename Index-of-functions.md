@@ -102,7 +102,7 @@ Here is the list of functions available in _lispe_:
 
 [cosine (val1 val2) cosine similarity](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions)
 
-[count object sub pos](https://github.com/naver/lispe/wiki/5.2-Functions#count-count-o-u-pos)
+[count@ object sub pos](https://github.com/naver/lispe/wiki/5.2-Functions#count-count-o-u-pos)
 
 [curl: Create a 'curl' object](https://github.com/naver/lispe/wiki/5.16-cURL-Library)
 
@@ -604,7 +604,7 @@ Here is the list of functions available in _lispe_:
 
 [setshape : (setshape container shape k1...kn value)](https://github.com/naver/lispe/wiki/5.2-Functions#setshape-setshape-container-shape-k1-k2-k3kn-value)
 
-[shift: (shift op lst (nb))](https://github.com/naver/lispe/wiki/5.2-Functions#shift-shift-op-lst-nb)
+[shift@: (shift@ op lst (nb))](https://github.com/naver/lispe/wiki/5.2-Functions#shift-shift-op-lst-nb)
 
 [short: (short e)](https://github.com/naver/lispe/wiki/5.2-Functions#short-short-e)
 
@@ -624,7 +624,7 @@ Here is the list of functions available in _lispe_:
 
 [sleep: (sleep tm)](https://github.com/naver/lispe/wiki/5.2-Functions#sleep-sleep-tm)
 
-[slice list size](https://github.com/naver/lispe/wiki/5.2-Functions#slice-slice-lst-size)
+[slice@ list size](https://github.com/naver/lispe/wiki/5.2-Functions#slice-slice-lst-size)
 
 [socket_blocking](https://github.com/naver/lispe/wiki/5.12-Sockets)
 
