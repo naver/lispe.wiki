@@ -464,11 +464,13 @@ Here is the list of functions available in _lispe_:
 
 [poisson_distribution: Poisson distribution](https://github.com/naver/lispe/wiki/5.5-Math-and-Random-Functions#random)
 
-[pop : (pop e cle)](https://github.com/naver/lispe/wiki/5.2-Functions#pop-pop-e-cle)
+[pop: (pop e (key))](https://github.com/naver/lispe/wiki/5.2-Functions#pop-pop-e-key)
 
 [popfirst : (popfirst e)](https://github.com/naver/lispe/wiki/5.2-Functions#popfirst-popfirst-e)
 
 [poplast : (poplast e)](https://github.com/naver/lispe/wiki/5.2-Functions#poplast-poplast-e)
+
+[popvalue: (popvalue e (key))](https://github.com/naver/lispe/wiki/5.2-Functions#popvalue-popvalue-e-key)
 
 [prettify : (prettify l)](https://github.com/naver/lispe/wiki/5.2-Functions#prettify-prettify-l)
 
