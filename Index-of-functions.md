@@ -450,6 +450,8 @@ Here is the list of functions available in _lispe_:
 
 [or : or Boolean](https://github.com/naver/lispe/wiki/5.2-Functions#or-or-boolean)
 
+[orvalue : or Boolean](https://github.com/naver/lispe/wiki/5.2-Functions#orvalue-orvalue-boolean)
+
 [ord (str) Returns the Unicode codes of each character of 'str'](https://github.com/naver/lispe/wiki/5.8-Strings)
 
 [over: (over 'function lst)](https://github.com/naver/lispe/wiki/5.2-Functions#over-over-function-list)
